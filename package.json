@@ -1,0 +1,31 @@
+{
+  "name": "automation-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress + TypeScript E2E automation suite: page objects, typed fixtures, network stubbing and API contract tests",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ronen1234a/automation-test.git"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "cypress",
+    "typescript",
+    "e2e",
+    "test-automation",
+    "page-object-model"
+  ],
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run",
+    "test:chrome": "cypress run --browser chrome",
+    "test:ui": "cypress run --spec \"cypress/e2e/0[0-5]-*/**\"",
+    "test:network": "cypress run --spec \"cypress/e2e/06-network/**\"",
+    "typecheck": "tsc -p cypress"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "cypress": "^16.4.0",
+    "typescript": "^7.0.2"
+  }
+}
